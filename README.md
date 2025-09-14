@@ -1,51 +1,50 @@
-<!-- Banner -->
-<p align="center">
-  <img src="https://raw.githubusercontent.com/kerenstake/kerenstake/main/assets/banner-official.png" alt="KerenStake Banner" width="100%" />
-</p>
+# ⚡ KerenStake
 
-<h1 align="center">KerenStake – Independent Validator Ops Engine</h1>
-
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&color=00FFB7&size=26&center=true&vCenter=true&width=700&lines=Professional+Validator+Services;Mainnet+&+Testnet;Reliability+&+Security;24/7+Support" />
-</p>
+> Enterprise-grade validator infrastructure for the next generation of blockchain networks.  
+> Reliable. Secure. Scalable.
 
 ---
 
-## 🛡️ Why KerenStake?
-
-- ✅ High Performance & 99.9% Uptime  
-- 🔒 Secure Infrastructure with Best Practices  
-- 🌍 Transparent Commission & Delegator-Friendly Policies  
-- 🤝 Supportive Community & Real Experience (> 3 Years)  
-
----
-
-## 📊 GitHub Stats
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=kerenstake&show_icons=true&theme=dark&count_private=true" height="160" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kerenstake&layout=compact&theme=dark" height="160" />
+  <a href="https://kerenstake.com"><img src="https://img.shields.io/badge/🌐-Website-ff00ff?style=for-the-badge&logo=firefox-browser&logoColor=white" /></a>
+  <a href="https://discord.com/users/1084171687702052925"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" /></a>
+  <a href="https://t.me/"><img src="https://img.shields.io/badge/Telegram-229ED9?style=for-the-badge&logo=telegram&logoColor=white" /></a>
+  <a href="https://explorer.kerenstake.com"><img src="https://img.shields.io/badge/Explorer-111111?style=for-the-badge&logo=chainlink&logoColor=00FFB7" /></a>
 </p>
 
 ---
 
-## 🔧 Stack & Tools
+## 🧩 About
+
+KerenStake is an open-source validator operations engine for blockchain networks.  
+We provide:
+
+- ✅ **Mainnet Validation** → High-availability infrastructure with strong security and uptime guarantees.  
+- 🧪 **Testnet Validation** → Early participation and adoption in emerging ecosystems.  
+- 🔐 **Security-First DevOps** → Professional Web3 infrastructure management, built with reliability and scalability in mind.  
+
+---
+
+## 🌐 Networks
+
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=linux,nginx,git,github,ts,nodejs,docs" />
+  <img src="https://img.shields.io/badge/Mainnet-Active-39FF14?style=for-the-badge&logo=power" />
+  <img src="https://img.shields.io/badge/Testnet-Expedition-00FFFF?style=for-the-badge&logo=flask&logoColor=black" />
 </p>
 
 ---
 
-## 🔗 Connect & Explore
-<p align="center">
-  <a href="https://kerenstake.com/services"><img src="https://img.shields.io/badge/Our%20Services-📦-00FFB7?style=for-the-badge&logo=service&logoColor=white" /></a>
-  <a href="https://kerenstake.com/explorer"><img src="https://img.shields.io/badge/Explorer-🛰️-FF00D9?style=for-the-badge&logo=explorer&logoColor=white" /></a>
-  <a href="https://github.com/kerenstake"><img src="https://img.shields.io/badge/GitHub-🔗-18181B?style=for-the-badge&logo=github&logoColor=white" /></a>
-  <a href="https://discord.com/users/1084171687702052925"><img src="https://img.shields.io/badge/Discord-💬-7289DA?style=for-the-badge&logo=discord&logoColor=white" /></a>
-</p>
+
+
+## 📬 Contact
+
+- 🌐 Website → [kerenstake.com](https://kerenstake.com)  
+- 📩 Email → hello@kerenstake.com  
+- 💬 Discord → [Join us](https://discord.com/users/1084171687702052925)  
+- 📡 Explorer → [explorer.kerenstake.com](https://explorer.kerenstake.com)  
 
 ---
 
-## 🐍 Contribution Graph
 <p align="center">
-  <img src="https://raw.githubusercontent.com/kerenstake/kerenstake/output/github-contribution-grid-snake.svg" alt="Contribution Snake" />
+  <sub>⚡ Powered by KerenStake — Secure. Reliable. Scalable. ⚡</sub>
 </p>
